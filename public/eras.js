@@ -1,4 +1,5 @@
-export const eras = [
+// 元号データ（年は元年の西暦）
+const ERAS = [
   {
     age: '慶応',
     name: '孝明天皇',

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>元号コンバーター</title>
+    <meta name="description" content="年号を入力すると生まれ年の変換をしてくれます" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="元号コンバーター" />
+    <meta property="og:description" content="年号を入力すると生まれ年の変換をしてくれます" />
+    <meta property="og:url" content="https://itizawa.github.io/era-converter/" />
+    <meta property="og:image" content="https://itizawa.github.io/era-converter/ogp.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@itizawa_pen" />
+    <meta name="twitter:creator" content="@itizawa_pen" />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>元号コンバーター</h1>
+      <p>あなたは明治〇〇年生まれ！？</p>
+    </header>
+
+    <main>
+      <p>あなたの生まれ年（西暦）を入力してください</p>
+
+      <div class="input-wrapper">
+        <input id="birth-year" class="year-input" type="number" min="0" max="3000" value="2000" aria-label="生まれ年（西暦）" />
+      </div>
+
+      <div id="recent-cards" class="cards"></div>
+
+      <div class="more-wrapper">
+        <button id="more-button" class="button button-more" type="button">もっと見る</button>
+      </div>
+
+      <div id="random-cards" class="cards"></div>
+
+      <p class="note">直近の元号に変換したものが表示されます!</p>
+
+      <h4>
+        ※当サイトの情報に誤りがある場合があります。
+        <br />
+        ご了承お願いします。
+      </h4>
+    </main>
+
+    <template id="card-template">
+      <div class="card">
+        <span class="card-era"></span> <span class="card-years"></span> 年生まれです！
+        <p class="card-name"></p>
+        <p class="card-reason"></p>
+        <div class="card-actions">
+          <a class="button button-tweet" target="_blank" rel="noopener noreferrer">Tweet!</a>
+        </div>
+      </div>
+    </template>
+
+    <script src="eras.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
